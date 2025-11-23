@@ -98,7 +98,15 @@ class LayoutMenuBar(BaseView):
                         ft.MenuItemButton(
                             content=ft.Text("Задание 1.6"),
                             on_click=lambda _: self.page.go("__Task1_6__"),
-                        )
+                        ),
+                        ft.MenuItemButton(
+                            content=ft.Text("Задание 3.7"),
+                            on_click=lambda _: self.page.go("__Task3_7__"),
+                        ),
+                        ft.MenuItemButton(
+                            content=ft.Text("Задание 5.9"),
+                            on_click=lambda _: self.page.go("__Task5_9__"),
+                        ),
                     ],
                 ),
             ],

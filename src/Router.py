@@ -5,6 +5,8 @@ from Core import System
 from view.BaseView import BaseView
 from view.TerminalView import TerminalView
 from view.Task1_6.Task1_6View import Task1_6View
+from view.Task3_7.Task3_7View import Task3_7View
+from view.Task5_9.Task5_9View import Task5_9View
 
 
 class Router:
@@ -13,7 +15,12 @@ class Router:
     current_route: str | None = None
     created_views: dict[str, BaseView]
     view: BaseView
-    routes_map = {"__Terminal__": TerminalView, "__Task1_6__": Task1_6View}
+    routes_map = {
+        "__Terminal__": TerminalView,
+        "__Task1_6__": Task1_6View,
+        "__Task3_7__": Task3_7View,
+        "__Task5_9__": Task5_9View,
+    }
 
     def __init__(self, page: ft.Page, events: AppEvents, system: System):
         self.page = page
