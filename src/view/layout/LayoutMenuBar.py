@@ -92,6 +92,15 @@ class LayoutMenuBar(BaseView):
                         ),
                     ],
                 ),
+                ft.SubmenuButton(
+                    content=ft.Text("Практические"),
+                    controls=[
+                        ft.MenuItemButton(
+                            content=ft.Text("Задание 1.6"),
+                            on_click=lambda _: self.page.go("__Task1_6__"),
+                        )
+                    ],
+                ),
             ],
         )
 

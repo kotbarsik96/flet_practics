@@ -4,6 +4,7 @@ from view.FolderView import FolderView
 from Core import System
 from view.BaseView import BaseView
 from view.TerminalView import TerminalView
+from view.Task1_6.Task1_6View import Task1_6View
 
 
 class Router:
@@ -12,7 +13,7 @@ class Router:
     current_route: str | None = None
     created_views: dict[str, BaseView]
     view: BaseView
-    routes_map = {"__Terminal__": TerminalView}
+    routes_map = {"__Terminal__": TerminalView, "__Task1_6__": Task1_6View}
 
     def __init__(self, page: ft.Page, events: AppEvents, system: System):
         self.page = page
